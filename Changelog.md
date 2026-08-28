@@ -1,3 +1,6 @@
+<!-- wiki-sync: source=docs/CHANGELOG.md commit=4a058298153db32283bbfa5c73f232ad834fefc4 -->
+> **Generated page — do not edit here.** The source of truth is [`docs/CHANGELOG.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/CHANGELOG.md) in the repo, at commit `4a05829`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
+
 # Changelog
 
 All notable changes to this project will be documented here.

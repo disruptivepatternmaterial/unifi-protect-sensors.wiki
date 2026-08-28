@@ -1,3 +1,6 @@
+<!-- wiki-sync: source=docs/PAYLOAD_GUIDE.md commit=7c78eac7640e1fcbe82ee081894e532b031d97db -->
+> **Generated page — do not edit here.** The source of truth is [`docs/PAYLOAD_GUIDE.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/PAYLOAD_GUIDE.md) in the repo, at commit `7c78eac`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
+
 # Payload Sanitization Guide
 
 ## Why We Need Fixtures

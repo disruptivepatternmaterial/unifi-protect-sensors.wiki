@@ -2,8 +2,7 @@
 
 - [[Home]]
 
-- [[CHANGELOG]]
-- [[ENTITIES]]
-- [[PAYLOAD_GUIDE]]
-- [[TESTING]]
-
+- [[Changelog]]
+- [[Entities]]
+- [[Payload-Guide]]
+- [[Testing]]

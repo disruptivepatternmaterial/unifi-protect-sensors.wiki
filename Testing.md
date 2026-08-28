@@ -1,3 +1,6 @@
+<!-- wiki-sync: source=docs/TESTING.md commit=3daf2c135d8d4511ce5e35cd7e4d19eeef0b6cce -->
+> **Generated page — do not edit here.** The source of truth is [`docs/TESTING.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/TESTING.md) in the repo, at commit `3daf2c1`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
+
 # Testing Guide
 
 ## Running Tests

@@ -1,3 +1,6 @@
+<!-- wiki-sync: source=docs/ENTITIES.md commit=a9cf1cc9e1b256d6c0632bd0636551fdc0b8fa5c -->
+> **Generated page — do not edit here.** The source of truth is [`docs/ENTITIES.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/ENTITIES.md) in the repo, at commit `a9cf1cc`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
+
 # Entity Reference
 
 This integration exposes the following entities for each discovered UniFi Protect sensor device.
