@@ -1,8 +1,9 @@
 ### Pages
 
-- [[CHANGELOG|CHANGELOG]]
-- [[ENTITIES|ENTITIES]]
-- [[PAYLOAD_GUIDE|PAYLOAD_GUIDE]]
-- [[TESTING|TESTING]]
+- [[Home]]
 
-_Published from `docs/` — edit there, not here._
+- [[CHANGELOG]]
+- [[ENTITIES]]
+- [[PAYLOAD_GUIDE]]
+- [[TESTING]]
+
