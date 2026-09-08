@@ -1,5 +1,5 @@
-<!-- wiki-sync: source=docs/CHANGELOG.md commit=2104e6d333f9bb4e013f8a9cef51419e2265dd2d -->
-> **Generated page — do not edit here.** The source of truth is [`docs/CHANGELOG.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/CHANGELOG.md) in the repo, at commit `2104e6d`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
+<!-- wiki-sync: source=docs/CHANGELOG.md commit=c2a9feced67178d72a9b6799f67fd6dd578c93dd -->
+> **Generated page — do not edit here.** The source of truth is [`docs/CHANGELOG.md`](https://github.com/disruptivepatternmaterial/unifi-protect-sensors/blob/main/docs/CHANGELOG.md) in the repo, at commit `c2a9fec`. Edits made in the wiki are overwritten by the next publish, and a wiki page cannot be reviewed in the same diff as the code it describes.
 
 # Changelog
 
